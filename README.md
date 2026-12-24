@@ -9,7 +9,7 @@ A ideia é simples: cada ferragem resolver um problema real do dia a dia de quem
 | Ferramenta | O que faz | Situação |
 |---|---|---|
 | Verificador de Backup | Confere se o arquivo de backup existe, se foi atualizado e se o tamanho está como esperado | ✅ Disponível (v1) |
-|Inventário de Rede|Lista os aparelhos vivos na rede|✅ Disponível (v1)|
+|Inventário de Rede|Lista os aparelhos vivos na rede|✅ Disponível (v2)|
 
 ## Por que SecureGrain?
 
